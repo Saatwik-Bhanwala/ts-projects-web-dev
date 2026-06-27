@@ -1,0 +1,90 @@
+body{
+    background-color: rgb(61, 57, 57);
+    margin: 0px;
+    padding: 0px;
+}
+
+header{
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+    font-size: 35px;
+    margin-top: 0px;
+    padding-top: 0px;
+}
+
+h1 {
+    margin: 0; 
+}
+
+#addlabel{
+    color: antiquewhite;
+    margin-left: 20px;
+    font-size: 23px;
+    font-family: Verdana, 'Lucida Sans', Tahoma, sans-serif;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+#addtask{
+    background-color: rgba(125, 255, 255, 0.856);
+    color: black;
+    font-size: 23px;
+    font-family: verdana, 'Lucida Sans';
+    margin-left: 10px;
+    margin-top: 15px;
+    font-style: italic;
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px;
+    border-width: 5px;
+    border-color: slategray;
+}
+
+#submit{
+    background-color: rgba(38, 255, 0, 0.581);
+    color: rgb(251, 0, 255);
+    font-size: 19px;
+    font-family: verdana, 'Lucida Sans';
+    margin-left: 20px;
+    margin-top: 15px;
+    font-weight: bold;
+    border-radius: 20px;
+    box-shadow: 3px 3px 5px;
+}
+#submit:hover{
+    font-size: 21px;
+    cursor: pointer;
+}
+
+
+.taskitem{
+    font-size: 23px;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left: 20px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.delete{
+    font-size: 23px;
+    color: rgb(201, 0, 0);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left: 10px;
+    margin-top: 15px;
+    font-weight: bold;
+    border-radius: 15px;
+    background-color: rgb(55, 52, 52);
+}
+.delete:hover{
+    font-size: 24.5px;
+    cursor: pointer;
+}
+
+.checkbox{
+    width: 21.75px;
+    height: 21.75px;
+    margin-top: 15px;
+    margin-left: 10px;
+}
